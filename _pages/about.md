@@ -44,6 +44,8 @@ I received my master's degree in 2026 from the [Chinese Information Processing L
 - **Alibaba Cloud PAI**, **Research Intern**, Mar. 2023 – Dec. 2023<br>
   Mentors: [Tianyou Guo](https://www.linkedin.com/in/%E5%A4%A9%E4%BD%91-%E9%83%AD-009538b1), [Xiafei Qiu](https://scholar.google.com/citations?user=wYVolWEAAAAJ), and Dr. [Zhen Zheng](https://jamesthez.github.io/)
 
+<link rel="stylesheet" href="{{ '/assets/css/publication-labels.css' | relative_url | bust_file_cache }}">
+
 <h2><a href="/publications/" style="color: inherit">Selected Publications</a></h2>
 
 <p><small>* Co-first authors · † Corresponding author</small></p>

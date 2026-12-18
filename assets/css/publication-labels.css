@@ -1,0 +1,4 @@
+/* al-folio uses the card background for unlinked labels and white for linked ones. */
+.publications abbr.badge {
+  --global-card-bg-color: #fff;
+}
