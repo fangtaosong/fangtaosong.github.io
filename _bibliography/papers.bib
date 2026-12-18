@@ -1,13 +1,38 @@
-@article{meng2026dosa,
+@inproceedings{meng2026dosa,
   title = {DoSA: Dots Sparse Attention},
   author = {Meng*, Fanxu and Fang*†, Taosong},
-  journal = {arXiv preprint arXiv:2610.13990},
-  year = {2026},
-  abbr = {arXiv’26},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
+  abbr = {ICLR’27},
   abstract = {Lossless sparse attention that skips provably unnecessary indexer computation while preserving exact token selection, accelerating sparse-attention indexing and reducing time to first token.},
   arxiv = {2610.13990},
   pdf = {dosa_report.pdf},
   code = {https://github.com/llm-sys/dosa-sglang},
+  selected = {true}
+}
+
+@inproceedings{pan2027lisa,
+  title = {LISA: Head-Fused Linear Indexing for Efficient Sparse Attention},
+  author = {Pan*, Zhixin and Meng*†, Fanxu and Wang, Zhaohui and Fang, Taosong and Zhang, Muhan},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
+  abbr = {ICLR’27},
+  abstract = {LISA fuses the linear part of a multi-head attention indexer into a single query. It ranks tokens with one dot product per key, reducing the cost of long-context prefill without retraining the model.},
+  pdf = {lisa.pdf},
+  code = {https://github.com/MuLabPKU/TransArch/tree/main/LISA},
+  selected = {false}
+}
+
+@techreport{meng2026nosa,
+  title = {NoSA: Native Dots Sparse Attention},
+  author = {Meng*†, Fanxu and Qin*, Cheng and Xia*, Zhuo and Zhang, Xiangdong and Yang, Yebin and Qin, Xiaohan and Pan, Zhixin and Gu, Zixuan and Wang, Yuhang and Fang†, Taosong},
+  institution = {Dots Studio, Xiaohongshu},
+  year = {2026},
+  abbr = {Tech Rep.’26},
+  additional_info = {*Technical Report*},
+  abstract = {NoSA adds a scaled indexer score to each selected token’s attention logit. The language modeling loss can then train the indexer alongside the backbone from the start, without a dense warmup or a separate distillation objective.},
+  pdf = {nosa.pdf},
+  code = {https://github.com/llm-sys/NoSA},
   selected = {true}
 }
 
