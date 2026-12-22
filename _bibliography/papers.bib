@@ -23,6 +23,20 @@
   selected = {false}
 }
 
+@techreport{fang2026dosapp,
+  title = {DoSA++: One Query, One Scan for Sparse Attention},
+  author = {Fang*, Taosong and Pan*, Zhixin and Meng*†, Fanxu},
+  institution = {Dots Studio, Xiaohongshu and Beijing Institute of Technology},
+  year = {2026},
+  abbr = {Tech Report},
+  additional_info = {*Technical Report*},
+  abstract = {DoSA++ folds multiple attention heads into one query to screen each key with a single dot product. Four neighboring queries then share a pool of candidates for reranking, reducing memory traffic during long-context inference without retraining the model.},
+  html = {https://www.alphaxiv.org/abs/2612.dosa-plus-plus-sparse-attention},
+  pdf = {dosapp_report.pdf},
+  code = {https://github.com/llm-sys/dosapp-artifact},
+  selected = {true}
+}
+
 @techreport{meng2026nosa,
   title = {NoSA: Native Dots Sparse Attention},
   author = {Meng*†, Fanxu and Qin*, Cheng and Xia*, Zhuo and Zhang, Xiangdong and Yang, Yebin and Qin, Xiaohan and Pan, Zhixin and Gu, Zixuan and Wang, Yuhang and Fang†, Taosong},
